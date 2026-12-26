@@ -8,8 +8,7 @@ import socket
 import threading
 import time
 import sqlite3
-import uuid
-import webbrowser
+import  uuid%
 from http.cookies import SimpleCookie
 from urllib.parse import parse_qs, urlparse
 
